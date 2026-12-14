@@ -26,3 +26,6 @@ rules/
 
 # Agent Plugins schemas, copied unchanged from agent-plugins.org.
 scripts/schemas/
+
+# @rushdb/dsh build output, written by packages/dsh/scripts/build.ts.
+packages/dsh/lib/
